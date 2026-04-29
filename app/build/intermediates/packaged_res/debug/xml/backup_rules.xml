@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- 包含所有数据 -->
+    <include domain="sharedpref" path="."/>
+    <include domain="database" path="."/>
+    <include domain="file" path="."/>
+    <include domain="external" path="."/>
+    
+    <!-- 排除临时文件和缓存 -->
+    <exclude domain="cache" path="."/>
+    <exclude domain="code_cache" path="."/>
+    <exclude domain="no_backup" path="."/>
+</full-backup-content>

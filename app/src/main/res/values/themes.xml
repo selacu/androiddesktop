@@ -28,9 +28,6 @@
         <!-- Dialog style -->
         <item name="alertDialogTheme">@style/Theme.MaterialComponents.Light.Dialog.Alert</item>
         
-        <!-- Progress bar -->
-        <item name="progressBarStyle">@style/Widget.MaterialComponents.ProgressIndicator.Circular.Indeterminate</item>
-        
         <!-- Scrollbar style -->
         <item name="android:scrollbarThumbVertical">@drawable/scrollbar_thumb</item>
         <item name="android:scrollbarTrackVertical">@drawable/scrollbar_track</item>
@@ -75,7 +72,7 @@
     </style>
     
     <!-- 进度条样式 -->
-    <style name="Widget.ProgressBar.Primary" parent="Widget.MaterialComponents.ProgressIndicator.Circular.Indeterminate">
+    <style name="Widget.ProgressBar.Primary" parent="Widget.AppCompat.ProgressBar">
         <item name="indeterminateTint">@color/primary</item>
     </style>
     
