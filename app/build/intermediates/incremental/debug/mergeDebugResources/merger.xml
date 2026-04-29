@@ -11452,7 +11452,7 @@
         <item name="alertDialogTheme">@style/Theme.MaterialComponents.Light.Dialog.Alert</item>
         
         
-        <item name="progressBarStyle">@style/Widget.MaterialComponents.ProgressIndicator.Circular.Indeterminate</item>
+        <item name="progressIndicatorStyle">@style/Widget.MaterialComponents.CircularProgressIndicator</item>
         
         
         <item name="android:scrollbarThumbVertical">@drawable/scrollbar_thumb</item>
@@ -11481,8 +11481,8 @@
         <item name="cardBackgroundColor">@color/surface</item>
         <item name="cardCornerRadius">16dp</item>
         <item name="cardElevation">8dp</item>
-    </style><style name="Widget.ProgressBar.Primary" parent="Widget.MaterialComponents.ProgressIndicator.Circular.Indeterminate">
-        <item name="indeterminateTint">@color/primary</item>
+    </style><style name="Widget.ProgressBar.Primary" parent="Widget.MaterialComponents.CircularProgressIndicator">
+        <item name="indicatorColor">@color/primary</item>
     </style><style name="Theme.RemoteDesktop.Fullscreen" parent="Theme.RemoteDesktop">
         <item name="android:windowFullscreen">true</item>
         <item name="android:windowContentOverlay">@null</item>
