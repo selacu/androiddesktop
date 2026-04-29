@@ -19,12 +19,12 @@ class ConnectionManager(private val listener: ConnectionListener) {
     private val executorService: ExecutorService = Executors.newCachedThreadPool()
     
     private var serverIp: String? = null
-    private var serverPort: Int = DEFAULT_PORT
+    private var serverPort: Int = 3389
     private var username: String? = null
     private var password: String? = null
     
     // 远程桌面默认端口
-    private val DEFAULT_PORT = 5900
+    private val DEFAULT_PORT = 3389
     
     // 网络超时设置（毫秒）
     private val CONNECTION_TIMEOUT = 15000 // 15秒

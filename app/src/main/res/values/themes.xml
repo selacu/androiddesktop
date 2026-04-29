@@ -28,9 +28,6 @@
         <!-- Dialog style -->
         <item name="alertDialogTheme">@style/Theme.MaterialComponents.Light.Dialog.Alert</item>
         
-        <!-- Progress bar -->
-        <item name="progressBarStyle">@style/Widget.MaterialComponents.ProgressIndicator.Circular.Indeterminate</item>
-        
         <!-- Scrollbar style -->
         <item name="android:scrollbarThumbVertical">@drawable/scrollbar_thumb</item>
         <item name="android:scrollbarTrackVertical">@drawable/scrollbar_track</item>
@@ -72,11 +69,6 @@
         <item name="cardBackgroundColor">@color/surface</item>
         <item name="cardCornerRadius">16dp</item>
         <item name="cardElevation">8dp</item>
-    </style>
-    
-    <!-- 进度条样式 -->
-    <style name="Widget.ProgressBar.Primary" parent="Widget.MaterialComponents.ProgressIndicator.Circular.Indeterminate">
-        <item name="indeterminateTint">@color/primary</item>
     </style>
     
     <!-- 全屏远程桌面主题 -->
