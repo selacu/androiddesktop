@@ -92,7 +92,6 @@ style Theme.RemoteDesktop.Fullscreen
 style Widget.Button.Primary
 style Widget.Button.Secondary
 style Widget.CardView.Primary
-style Widget.ProgressBar.Primary
 style Widget.TextInputLayout.Outlined
 xml backup_rules
 xml data_extraction_rules

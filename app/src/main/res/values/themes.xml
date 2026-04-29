@@ -71,11 +71,6 @@
         <item name="cardElevation">8dp</item>
     </style>
     
-    <!-- 进度条样式 -->
-    <style name="Widget.ProgressBar.Primary" parent="Widget.AppCompat.ProgressBar">
-        <item name="indeterminateTint">@color/primary</item>
-    </style>
-    
     <!-- 全屏远程桌面主题 -->
     <style name="Theme.RemoteDesktop.Fullscreen" parent="Theme.RemoteDesktop">
         <item name="android:windowFullscreen">true</item>
